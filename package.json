@@ -15,6 +15,6 @@
     "astro": "^7.4.14"
   },
   "devDependencies": {
-    "puppeteer": "^26.0.0"
+    "puppeteer": "^26.1.0"
   }
 }
